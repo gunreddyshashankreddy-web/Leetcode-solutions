@@ -63,6 +63,7 @@ My LeetCode problem solutions in Java
 | ------- |
 | [0002-add-two-numbers](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0086-partition-list](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0086-partition-list) |
 ## Math
 |  |
 | ------- |
@@ -118,6 +119,7 @@ My LeetCode problem solutions in Java
 |  |
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0086-partition-list](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0344-reverse-string) |
