@@ -18,6 +18,7 @@ My LeetCode problem solutions in Java
 | [0739-daily-temperatures](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1528-shuffle-string](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
@@ -36,6 +37,7 @@ My LeetCode problem solutions in Java
 | ------- |
 | [0063-unique-paths-ii](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0994-rotting-oranges](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0994-rotting-oranges) |
 ## String
 |  |
 | ------- |
@@ -171,6 +173,7 @@ My LeetCode problem solutions in Java
 | [0102-binary-tree-level-order-traversal](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0994-rotting-oranges](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
