@@ -21,6 +21,7 @@ My LeetCode problem solutions in Java
 | [0994-rotting-oranges](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1528-shuffle-string](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1528-shuffle-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -38,6 +39,7 @@ My LeetCode problem solutions in Java
 | [0063-unique-paths-ii](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0994-rotting-oranges](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## String
 |  |
 | ------- |
@@ -174,6 +176,7 @@ My LeetCode problem solutions in Java
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0994-rotting-oranges](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/gunreddyshashankreddy-web/Leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Binary Tree
 |  |
 | ------- |
